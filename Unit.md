@@ -1,0 +1,1 @@
+The unit is the main currency of the game and can be used to purchase upgrades in the shop. More uses for units are planned to be developed in the future.

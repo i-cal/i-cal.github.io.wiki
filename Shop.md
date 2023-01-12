@@ -8,7 +8,7 @@ Item costs are calculated based on estimated [unit](https://github.com/i-cal/i-c
 * =[@[Units Per Second]]*[@[Time For Upgrade]]
 
 # Click Upgrades
-Currently, there is one click upgrade available in the game.
+Currently, there is one click upgrade available in the game. This is planned to be expanded later in development.
 
 ## Upgrade your clicking power by x2!
 This upgrade will double your clicking power and can be purchased up to 10 times for a maximum clicking power of 1,024 [units](https://github.com/i-cal/i-cal.github.io/wiki/Currencies#unit) per click.
@@ -86,3 +86,45 @@ Upgrade # | Cost | Click Power | Time For Upgrade | Units Per Second
 </html>
 
 # Idle Generation
+There is currently one idle generator available in the game. This is planned to be expanded later in development.
+
+## Tier 1 Unit Generator
+The Tier 1 Unit Generator is an upgradeable unit generator, capable of producing a maximum of 512,000 units per second. This generator can be upgraded 10 times.
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/knapp/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/knapp/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Upgrade # | Cost | Gen Per Second | Time For Upgrade | Units Per Second
+-- | -- | -- | -- | --
+1 | 57600 | 0 | 30 | 1920
+2 | 175200 | 1000 | 60 | 2920
+3 | 352800 | 2000 | 90 | 3920
+4 | 710400 | 4000 | 120 | 5920
+5 | 1488000 | 8000 | 150 | 9920
+6 | 3225600 | 16000 | 180 | 17920
+7 | 7123200 | 32000 | 210 | 33920
+8 | 15820800 | 64000 | 240 | 65920
+9 | 35078400 | 128000 | 270 | 129920
+10 | 77376000 | 256000 | 300 | 257920
+
+
+
+</body>
+
+</html>

@@ -1,7 +1,7 @@
 Currently, there is one click upgrade available in the game.
 
 ### Upgrade your clicking power by x2!
-This upgrade will double your clicking power, and can be purchased up to 10 times for a clicking power of 1,024 [units](https://github.com/i-cal/i-cal.github.io/wiki/Unit)per click.
+This upgrade will double your clicking power, and can be purchased up to 10 times for a clicking power of 1,024 [units](https://github.com/i-cal/i-cal.github.io/wiki/Unit) per click.
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"

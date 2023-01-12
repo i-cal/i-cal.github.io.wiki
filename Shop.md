@@ -4,7 +4,7 @@ The shop contains two categories of items:
 
 These items are available for purchase using [units](https://github.com/i-cal/i-cal.github.io/wiki/Currencies#unit).
 
-Item costs are calculated based on estimated unit gain per second and an estimated amount of time expected to wait for the upgrade.
+Item costs are calculated based on estimated [unit](https://github.com/i-cal/i-cal.github.io/wiki/Currencies#unit) gain per second and an estimated amount of time expected to wait for the upgrade.
 * =[@[Units Per Second]]*[@[Time For Upgrade]]
 
 # Click Upgrades

@@ -54,7 +54,7 @@ Upgrade # | Cost | Click Power | Time For Upgrade | Units Per Second
 There is currently one idle generator available in the game. This is planned to be expanded later in development.
 
 ## Tier 1 Unit Generator
-The Tier 1 Unit Generator is an upgradeable unit generator, capable of producing a maximum of 512,000 units per second. This generator can be upgraded 10 times.
+The Tier 1 Unit Generator is an upgradeable [unit](https://github.com/i-cal/i-cal.github.io/wiki/Currencies#unit) generator, capable of producing a maximum of 512,000 [units](https://github.com/i-cal/i-cal.github.io/wiki/Currencies#unit) per second. This generator can be upgraded 10 times.
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
